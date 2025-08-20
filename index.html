@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Memoryy Shutter</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div class="logo">Memoryy Shutter</div>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="hamburger">☰</div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" style="background-image: url('background_image.jpg');">
+      <h1>Beyond pictures—we capture feelings.</h1>
+      <p>Ready to travel for your story.</p>
+      <a href="services.html" class="btn">View My Work</a>
+    </section>
+
+    <section class="container">
+      <h2 style="text-align: center;" data-aos="fade-down">Featured Work</h2>
+      <div class="gallery-grid">
+        <img src="images/IMG_20201219_175023.jpg" alt="A featured event photo" data-aos="fade-up">
+        <img src="images/IMG_20210512_004636.jpg" alt="A featured nature photo" data-aos="fade-up" data-aos-delay="200">
+        <img src="images/IMG_20250509_234836.jpg" alt="A featured portrait photo" data-aos="fade-up" data-aos-delay="400">
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Memoryy Shutter. All Rights Reserved.</p>
+  </footer>
+
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+  <script>
+    const hamburger = document.querySelector('.hamburger');
+    const navLinks = document.querySelector('.nav-links');
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+  
+</body>
+</html>

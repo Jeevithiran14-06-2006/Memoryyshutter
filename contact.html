@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Memoryy Shutter</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+  <header>
+    <nav>
+  <div class="logo">Memoryy Shutter</div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="hamburger">☰</div>
+</nav>
+  </header>
+  <main>
+    <section class="container" style="text-align: center;">
+      <h1>Get In Touch</h1>
+      <p>Have a question or want to book a session? Reach out directly or use the form below. I’d love to hear from you!      
+      </p>
+      <div class="contact-details">
+        <p><i class="fas fa-phone-alt"></i> <a href="tel:+918838575292">+91 88385 75292</a></p>
+        <p><i class="fas fa-envelope"></i> <a href="mailto:memoryyshutter@gmail.com">memoryyshutter@gmail.com</a></p>
+        <p><i class="fab fa-instagram"></i> <a href="https://www.instagram.com/memoryy_shutter" target="_blank" rel="noopener noreferrer">@memoryy_shutter</a></p>
+      </div>
+<form class="contact-form" action="https://formspree.io/f/xgvzbrrk" method="POST">
+  <label for="name">Your Name</label>
+  <input type="text" id="name" name="name" required>
+  <label for="email">Your Email</label>
+  <input type="email" id="email" name="email" required>
+  <label for="message">Your Message</label>
+  <textarea id="message" name="message" rows="6" required></textarea>
+  <button type="submit" class="btn">Send Message</button>
+</form>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 Memoryy Shutter. All Rights Reserved.</p>
+  </footer>
+  <script>
+  const hamburger = document.querySelector('.hamburger');
+  const navLinks = document.querySelector('.nav-links');
+  hamburger.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Memoryy Shutter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+   <nav>
+  <div class="logo">Memoryy Shutter</div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="hamburger">☰</div>
+</nav>
+  </header>
+  <main>
+  <section class="container">
+    <h1 style="text-align: center;">About Me</h1>
+    <div class="about-content">
+  <img src="background_image.jpg" alt="A photo of Jeevi, the photographer" data-aos="fade-right">
+  <div data-aos="fade-left" data-aos-delay="200">
+    <h2>Hello, I'm Jeevi. Welcome to Memoryy Shutter.</h2>
+    <p>
+      For me, photography is more than just taking pictures—it’s about freezing a moment in time and telling a story filled with emotion...
+    </p>
+    <p>
+      I believe the best photographs are born from genuine connection and authentic feelings...
+    </p>
+    <a href="contact.html" class="btn">Let's Create Together</a>
+  </div>
+</div>
+  </section>
+</main>
+  <footer>
+    <p>&copy; 2025 Memoryy Shutter. All Rights Reserved.</p>
+  </footer>
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+  <script>
+  const hamburger = document.querySelector('.hamburger');
+  const navLinks = document.querySelector('.nav-links');
+  hamburger.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+  });
+</script>
+</body>
+</html>

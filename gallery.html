@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Memoryy Shutter</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/simplelightbox/2.14.2/simple-lightbox.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">Memoryy Shutter</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html" class="active">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="hamburger">☰</div>
+    </nav>
+  </header>
+  <main>
+    <section class="container">
+      <h1 style="text-align: center;" data-aos="fade-down">Our Portfolio</h1>
+      <div class="filter-buttons" data-aos="fade-up" data-aos-delay="100">
+        <button class="btn active" data-filter="all">All</button>
+        <button class="btn" data-filter="weddings">Weddings</button>
+        <button class="btn" data-filter="portraits">Portraits</button>
+        <button class="btn" data-filter="nature">Nature</button>
+        <button class="btn" data-filter="events">Events</button>
+      </div>
+      <div class="gallery-grid">
+        <a href="natural-pic/IMG_20201219_175023.jpg" data-aos="zoom-in">
+          <img src="natural-pic/IMG_20201219_175023.jpg" alt="Events photo" data-category="events">
+        </a>
+        <a href="natural-pic/IMG-20241202-WA0007.jpg" data-aos="zoom-in" data-aos-delay="100">
+          <img src="natural-pic/IMG-20241202-WA0007.jpg" alt="Portrait photo" data-category="portraits">
+        </a>
+        <a href="natural-pic/IMG_20250509_234836.jpg" data-aos="zoom-in" data-aos-delay="200">
+          <img src="natural-pic/IMG_20250509_234836.jpg" alt="Nature photo" data-category="nature">
+        </a>
+        <a href="natural-pic/IMG-20250816-WA0007.jpg" data-aos="zoom-in" data-aos-delay="100">
+          <img src="natural-pic/IMG-20250816-WA0007.jpg" alt="Portrait photo" data-category="portraits">
+        </a>
+        <a href="natural-pic/IMG-20250816-WA0011.jpg" data-aos="zoom-in" data-aos-delay="300">
+            <img src="natural-pic/IMG-20250816-WA0011.jpg" alt="Portrait photo" data-category="portraits">
+        </a>
+        <a href="natural-pic/IMG_20210512_004636.jpg" data-aos="zoom-in" data-aos-delay="300">
+          <img src="natural-pic/IMG_20210512_004636.jpg" alt="Nature photo" data-category="nature">
+        </a>
+        <a href="natural-pic/IMG-20250816-WA0012.jpg" data-aos="zoom-in" data-aos-delay="100">
+            <img src="natural-pic/IMG-20250816-WA0012.jpg" alt="Nature photo" data-category="nature">
+        </a>
+        <a href="natural-pic/IMG-20250816-WA0010.jpg" data-aos="zoom-in" data-aos-delay="200">
+            <img src="natural-pic/IMG-20250816-WA0010.jpg" alt="Events photo" data-category="events">
+        </a>
+        <a href="natural-pic/IMG-20250816-WA0008.jpg" data-aos="zoom-in" data-aos-delay="200">
+          <img src="natural-pic/IMG-20250816-WA0008.jpg" alt="Events photo" data-category="events">
+        </a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 Memoryy Shutter. All Rights Reserved.</p>
+  </footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/simplelightbox/2.14.2/simple-lightbox.min.js"></script>
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    new SimpleLightbox('.gallery-grid a');
+    AOS.init();
+    const filterButtons = document.querySelectorAll('.filter-buttons .btn');
+    const galleryItems = document.querySelectorAll('.gallery-grid a');
+    filterButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        const filter = button.getAttribute('data-filter');
+        filterButtons.forEach(btn => btn.classList.remove('active'));
+        button.classList.add('active');
+        galleryItems.forEach(item => {
+          const category = item.querySelector('img').getAttribute('data-category');
+          if (filter === 'all' || category === filter) {
+            item.style.display = 'block';
+          } else {
+            item.style.display = 'none';
+          }
+        });
+      });
+    });
+    const hamburger = document.querySelector('.hamburger');
+    const navLinks = document.querySelector('.nav-links');
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
